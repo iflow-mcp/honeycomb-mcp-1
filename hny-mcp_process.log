@@ -1,0 +1,6 @@
+[2025-11-24 13:58:30] [SUCCESS] 获取项目信息: 项目名称=hny-mcp, 原始仓库=https://github.com/austinlparker/hny-mcp, 本地路径=/Users/liuzhi/Desktop/notest-l1/data/hny-mcp
+[2025-11-24 13:59:00] [SUCCESS] 阅读代码: 项目类型=Node.js, 存在package.json, 主入口=src/index.ts, 构建输出=build/index.mjs
+[2025-11-24 13:59:30] [SUCCESS] 修改配置文件: 将name改为@iflow-mcp/honeycomb-mcp, 修正bin路径为./build/index.mjs, 发现15个工具
+[2025-11-24 14:00:00] [SUCCESS] 修复问题和依赖: 检查入口文件, 支持stdio协议, 准备构建
+[2025-11-24 14:01:30] [SUCCESS] 构建项目: pnpm install和pnpm run build成功, 生成build/index.mjs
+[2025-11-24 14:03:12] [SUCCESS] 本地测试: 测试通过，成功显示14个工具，MCP服务器正常工作

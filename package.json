@@ -1,11 +1,11 @@
 {
-  "name": "@honeycombio/honeycomb-mcp",
+  "name": "@iflow-mcp/honeycomb-mcp",
   "version": "0.0.1",
   "description": "Model Context Protocol server for Honeycomb",
   "type": "module",
   "main": "build/index.mjs",
   "bin": {
-    "honeycomb-mcp": "./build/server.js"
+    "honeycomb-mcp": "./build/index.mjs"
   },
   "scripts": {
     "build": "tsc --noEmit && esbuild src/index.ts --bundle --platform=node --format=esm --outfile=build/index.mjs",
